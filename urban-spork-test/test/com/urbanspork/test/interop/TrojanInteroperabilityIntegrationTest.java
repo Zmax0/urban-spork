@@ -2,6 +2,7 @@ package com.urbanspork.test.interop;
 
 import com.urbanspork.common.config.ServerConfig;
 import com.urbanspork.common.protocol.Protocol;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.EnumSource;
 import org.junit.jupiter.params.provider.MethodSource;
@@ -11,6 +12,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.stream.Stream;
 
+@Tag("integration")
 class TrojanInteroperabilityIntegrationTest extends InteropTestSupport {
     private static final String IMAGE = InteropPeerImages.load().trojan().reference();
 

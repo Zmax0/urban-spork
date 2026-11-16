@@ -3,6 +3,7 @@ package com.urbanspork.test.interop;
 import com.urbanspork.common.codec.CipherKind;
 import com.urbanspork.common.config.ServerConfig;
 import com.urbanspork.common.protocol.Protocol;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.EnumSource;
 import org.junit.jupiter.params.provider.MethodSource;
@@ -12,6 +13,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.stream.Stream;
 
+@Tag("networking")
 class VMessInteroperabilityIntegrationTest extends InteropTestSupport {
     private static final String IMAGE = InteropPeerImages.load().vmess().reference();
 
@@ -72,9 +74,11 @@ class VMessInteroperabilityIntegrationTest extends InteropTestSupport {
         if (client) {
             vmess.put("settings", Map.of("vnext", List.of(Map.of("address", HOST, "port", remote.getPort(), "users", List.of(user)))));
             vmess.put("mux", Map.of("enabled", false));
-            config = Map.of("log", Map.of("loglevel", "debug"),
+            config = Map.of(
+                "log", Map.of("loglevel", "debug"),
                 "inbounds", List.of(Map.of("listen", HOST, "port", socksPort, "protocol", "socks", "settings", Map.of("auth", "noauth", "udp", true, "ip", HOST))),
-                "outbounds", List.of(vmess));
+                "outbounds", List.of(vmess)
+            );
         } else {
             vmess.put("listen", HOST);
             vmess.put("port", remote.getPort());

@@ -3,6 +3,7 @@ package com.urbanspork.test.interop;
 import com.urbanspork.common.codec.CipherKind;
 import com.urbanspork.common.config.ServerConfig;
 import com.urbanspork.common.protocol.Protocol;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.EnumSource;
 import org.junit.jupiter.params.provider.MethodSource;
@@ -10,6 +11,7 @@ import org.junit.jupiter.params.provider.MethodSource;
 import java.util.LinkedHashMap;
 import java.util.stream.Stream;
 
+@Tag("integration")
 class ShadowsocksInteroperabilityIntegrationTest extends InteropTestSupport {
     private static final InteropPeerImages IMAGES = InteropPeerImages.load();
 
