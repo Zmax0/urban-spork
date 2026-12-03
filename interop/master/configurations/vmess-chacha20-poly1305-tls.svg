@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="168" height="20" role="img" aria-label="interop vmess/chacha20-poly1305-tls: 4/4 passing; master; 7f774d483e06">
-  <title>interop vmess/chacha20-poly1305-tls: 4/4 passing; master; 7f774d483e06</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="168" height="20" role="img" aria-label="interop vmess/chacha20-poly1305-tls: 4/4 passing; master; 9c179554c5db">
+  <title>interop vmess/chacha20-poly1305-tls: 4/4 passing; master; 9c179554c5db</title>
   <linearGradient id="s" x2="0" y2="100%"><stop offset="0" stop-color="#bbb" stop-opacity=".1"/><stop offset="1" stop-opacity=".1"/></linearGradient>
   <clipPath id="r"><rect width="168" height="20" rx="3" fill="#fff"/></clipPath>
   <g clip-path="url(#r)"><path fill="#555" d="M0 0h52v20H0z"/><path fill="#4c1" d="M52 0h116v20H52z"/><path fill="url(#s)" d="M0 0h168v20H0z"/></g>
