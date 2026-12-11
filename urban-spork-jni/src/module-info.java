@@ -1,6 +1,4 @@
 module com.urbanspork.jni {
-    requires io.questdb.jar.jni;
-
     exports com.urbanspork.jni;
     exports com.urbanspork.jni.aes128;
     exports com.urbanspork.jni.aes128gcm;

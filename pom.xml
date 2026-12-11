@@ -25,7 +25,6 @@
     <jackson.version>3.2.4</jackson.version>
     <logback.version>1.6.5</logback.version>
     <netty.version>4.2.19.Final</netty.version>
-    <jar-jni.version>1.2.0</jar-jni.version>
     <javafx.version>26.0.2</javafx.version>
     <caffeine.version>3.2.4</caffeine.version>
     <os-maven-plugin.version>1.7.1</os-maven-plugin.version>
@@ -109,11 +108,6 @@
         <groupId>io.netty</groupId>
         <artifactId>netty-codec-http3</artifactId>
         <version>${netty.version}</version>
-      </dependency>
-      <dependency>
-        <groupId>org.questdb</groupId>
-        <artifactId>jar-jni</artifactId>
-        <version>${jar-jni.version}</version>
       </dependency>
       <dependency>
         <groupId>org.openjfx</groupId>

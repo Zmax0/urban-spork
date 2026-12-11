@@ -7,12 +7,6 @@
     <version>${revision}</version>
   </parent>
   <artifactId>urban-spork-jni</artifactId>
-  <dependencies>
-    <dependency>
-      <groupId>org.questdb</groupId>
-      <artifactId>jar-jni</artifactId>
-    </dependency>
-  </dependencies>
   <build>
     <plugins>
       <plugin>
