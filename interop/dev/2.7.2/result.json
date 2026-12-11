@@ -1,11 +1,11 @@
 {
   "branch": "dev/2.7.2",
-  "commit": "fb795d98448e5257f516c87d641c857ae4f1d604",
-  "run_id": "48281150646",
-  "run_number": 13,
+  "commit": "9c179554c5db003cc5bf20638deb44b2006ebad7",
+  "run_id": "48709138686",
+  "run_number": 15,
   "run_attempt": 1,
-  "run_url": "https://github.com/Zmax0/urban-spork/actions/runs/48281150646",
-  "generated_at": "2026-12-09T10:29:05.845736+00:00",
+  "run_url": "https://github.com/Zmax0/urban-spork/actions/runs/48709138686",
+  "generated_at": "2026-12-11T03:57:08.921450+00:00",
   "protocols": {
     "shadowsocks": {
       "tests": 26,
@@ -89,8 +89,8 @@
         }
       },
       "job": {
-        "commit": "fb795d98448e5257f516c87d641c857ae4f1d604",
-        "run_id": "48281150646",
+        "commit": "9c179554c5db003cc5bf20638deb44b2006ebad7",
+        "run_id": "48709138686",
         "run_attempt": 1,
         "docker": "success",
         "verify": "success"
@@ -195,8 +195,8 @@
         }
       },
       "job": {
-        "commit": "fb795d98448e5257f516c87d641c857ae4f1d604",
-        "run_id": "48281150646",
+        "commit": "9c179554c5db003cc5bf20638deb44b2006ebad7",
+        "run_id": "48709138686",
         "run_attempt": 1,
         "docker": "success",
         "verify": "success"
@@ -231,8 +231,8 @@
         }
       },
       "job": {
-        "commit": "fb795d98448e5257f516c87d641c857ae4f1d604",
-        "run_id": "48281150646",
+        "commit": "9c179554c5db003cc5bf20638deb44b2006ebad7",
+        "run_id": "48709138686",
         "run_attempt": 1,
         "docker": "success",
         "verify": "success"
