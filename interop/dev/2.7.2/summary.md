@@ -2,7 +2,7 @@
 
 **passed: 66/66 passing** (60 forwarding cases + 6 wrong-credential cases).
 
-Branch: `dev/2.7.2` · Commit: `9c179554c5db003cc5bf20638deb44b2006ebad7` · [Run](https://github.com/Zmax0/urban-spork/actions/runs/48709138686)
+Branch: `dev/2.7.2` · Commit: `93dba6262547cb0cb77394335f08b2a35123b026` · [Run](https://github.com/Zmax0/urban-spork/actions/runs/48742060990)
 
 | Protocol | Passed / expected | Failures | Errors | Skipped | Flaky | Status |
 | --- | ---: | ---: | ---: | ---: | ---: | --- |
